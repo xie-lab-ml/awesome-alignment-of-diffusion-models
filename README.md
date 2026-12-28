@@ -156,6 +156,7 @@ We try to include recent papers in time, which will be soon added in future revi
 * RewardDance: Reward Scaling in Visual Generation. arXiv 2025, [[pdf]](https://arxiv.org/pdf/2509.08826)
 * HPSv3: Towards Wide-Spectrum Human Preference Score. ICCV 2025, [[pdf]](https://arxiv.org/pdf/2508.03789)
 * F‑Bench: Rethinking Human Preference Evaluation Metrics in Face Generation. ICCV 2025, [[pdf]](https://openaccess.thecvf.com/content/ICCV2025/html/Zhao_F-Bench_Rethinking_Human_Preference_Evaluation_Metrics_in_Face_Generation_ICCV_2025_paper.html) 
+* RewardHarness: Self-Evolving Agentic Post-Training. arXiv 2026, [[pdf]](https://arxiv.org/abs/2605.08703)
 
   
 
