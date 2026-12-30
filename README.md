@@ -158,6 +158,7 @@ We try to include recent papers in time, which will be soon added in future revi
 * F‑Bench: Rethinking Human Preference Evaluation Metrics in Face Generation. ICCV 2025, [[pdf]](https://openaccess.thecvf.com/content/ICCV2025/html/Zhao_F-Bench_Rethinking_Human_Preference_Evaluation_Metrics_in_Face_Generation_ICCV_2025_paper.html) 
 
   
+* Where, What, Why, and Importance: Structured Defect Grounding for Text-to-Image Feedback. NeurIPS 2026, [[pdf]](https://arxiv.org/abs/2606.06113)
 
 ## Fundamentals of Human Alignment
 ### Preference Modeling 
